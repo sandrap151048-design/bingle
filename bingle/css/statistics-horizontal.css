@@ -1,0 +1,61 @@
+/* Statistics Horizontal Layout CSS */
+.statistics {
+    display: flex !important;
+    justify-content: space-around;
+    align-items: center;
+    padding: 4rem 2rem;
+    background: #0F0F0F;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 2rem;
+}
+
+.stat-card {
+    flex: 1;
+    text-align: center;
+    padding: 1rem;
+}
+
+.stat-number {
+    display: block;
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #7C3AED;
+    margin-bottom: 0.5rem;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 0.875rem;
+    color: #A0A0A0;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .statistics {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    .stat-card {
+        flex: none;
+        width: 100%;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .statistics {
+        padding: 2rem 1rem;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+}
